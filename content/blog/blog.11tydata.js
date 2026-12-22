@@ -3,4 +3,6 @@ export default {
 		"posts"
 	],
 	"layout": "layouts/post.njk",
+	// Captured prompts and code can contain literal Nunjucks expressions.
+	templateEngineOverride: "md",
 };
