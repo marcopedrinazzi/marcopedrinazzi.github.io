@@ -203,4 +203,10 @@ Curious to read more? This is the ninth post in my Ollama honeypot series. Read 
 138.199.43.73
 ```
 
+ARTEX task IDs seen in the first campaign (from the `/app/data/tasks/<id>` paths in the prompts), December 11–18.
+
+```
+341, 375, 398, 410, 413, 415, 419, 421, 434, 438, 439, 440, 441
+```
+
 [Read the original article](https://posts.inthecyber.com/tales-of-an-ollama-honeypot-part-9-how-artex-fell-into-my-trap-and-exposed-two-campaigns-b00c022d0313).
